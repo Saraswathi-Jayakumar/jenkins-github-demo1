@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Source code is available in workspace'
-                sh 'ls -lrt'
+                sh 'ls -la'
             }
         }
 
